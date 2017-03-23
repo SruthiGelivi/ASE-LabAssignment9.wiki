@@ -7,7 +7,7 @@ Used the Lab Assignment 7 mash up application on ionic framework to create a pri
  
 
 
-
+![Home Page](https://github.com/SruthiGelivi/ASE-LabAssignment9/blob/master/Documentation/WebApp2.png)
 
 
 
