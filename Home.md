@@ -28,6 +28,12 @@ Used the Lab Assignment 7 mash up application on ionic framework to create a pri
 ![Homepage2](https://github.com/SruthiGelivi/ASE-LabAssignment9/blob/master/Documentation/WebApp1.png)
 
 
+Android Application:
+
+
+![Android - Home](https://github.com/SruthiGelivi/ASE-LabAssignment9/blob/master/Documentation/Ionic-Android.png)
+
+
 **Console Output when server.js file is run**
 
 
